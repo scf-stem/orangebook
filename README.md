@@ -1,5 +1,11 @@
 # 花叔橙皮书创作 Skill（Zerox逆向工程版）
 
+**快速安装**
+
+```bash
+npx skills add https://github.com/scf-stem/huashu-bookwriter
+```
+
 <div align="center">
 
 **花叔风格的书籍创作框架**
